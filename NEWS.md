@@ -1,3 +1,43 @@
+# rgrpc 0.1.2
+
+- The package installs where gRPC C++ cannot be linked, as a stub whose
+  functions error; the new `grpc_available()` reports which build is
+  installed, and tests and examples skip on a stub. CRAN's macOS
+  builders have no gRPC, and its libc++ clang builders have only a
+  libstdc++ gRPC, which linked into a shared object that then failed to
+  load. `configure` now links a test program with R's own C++ compiler
+  instead of trusting pkg-config alone. `RGRPC_REQUIRE_GRPC=true` turns
+  the stub fallback into an install error; CI sets it on the legs that
+  have gRPC and adds a leg without it.
+- The `.Call` routine table moved to `src/routines.h`, shared by the real
+  build and the stub.
+- gRPC is initialized once, when the DLL loads, and shut down at unload
+  or R exit, instead of coming up and down with every client and server.
+  Each start ran abseil's debug deadlock bookkeeping, whose
+  frame-pointer stack walk read uninitialized stack through the
+  package's frames on builds without frame pointers: the valgrind
+  reports on CRAN's Fedora machine. Fork behavior is unchanged
+  (`tools/fork-probe.sh`).
+- `configure` compiles its gRPC link test with R's PIC flags, so a
+  `-pie` in LDFLAGS no longer fails it on hardened toolchains.
+- `configure` checks for pkg-config with `pkg-config --version` rather
+  than `command -v`, which R-devel's check flags as a possible bashism.
+- On macOS the package links CoreFoundation, which a static abseil (as
+  in CRAN's macOS recipes) needs but does not list in its pkg-config
+  files.
+- SystemRequirements names the Fedora (`grpc-cpp`, `grpc-devel`,
+  `protobuf-devel`) and Homebrew packages as well as the Debian ones.
+- The TLS tests set certificate extensions explicitly, so they pass
+  with OpenSSL 1.1, OpenSSL 3, and LibreSSL, and stop cleanly if the
+  certificates cannot be generated.
+- `configure` drops warning options from pkg-config's flags and passes
+  the include directories as `-isystem`. abseil's .pc files carry its
+  own `-Wno-...` options, which R CMD check reported as non-portable
+  flags, and gRPC 1.83's headers raise deprecation warnings against
+  newer abseil releases (Homebrew), which it reported as the package's.
+- CI installs `checkbashisms` on macOS, targets the runner's macOS when
+  linking Homebrew's gRPC, and fails on check WARNINGs.
+
 # rgrpc 0.1.1
 
 - First CRAN release, resubmitted after the review of 0.1.0. DESCRIPTION links the
