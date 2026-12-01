@@ -1,8 +1,8 @@
 Package: rgrpc
 Type: Package
 Title: Asynchronous 'gRPC' Client and Server Runtime
-Version: 0.1.2
-Date: 2026-10-02
+Version: 0.1.3
+Date: 2026-12-01
 Authors@R: c(
     person("Troy", "Hernandez", role = c("aut", "cre"), email = "troy@cornball.ai",
            comment = c(ORCID = "0009-0005-4248-604X")),
@@ -33,10 +33,10 @@ SystemRequirements: gRPC C++ (tested 1.48 to 1.83) and protobuf
 Encoding: UTF-8
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: yes
-Packaged: 2026-10-02 18:52:20 UTC; troy
+Packaged: 2026-12-01 21:33:21 UTC; troy
 Author: Troy Hernandez [aut, cre] (ORCID:
     <https://orcid.org/0009-0005-4248-604X>),
   cornball.ai [cph]
 Maintainer: Troy Hernandez <troy@cornball.ai>
 Repository: CRAN
-Date/Publication: 2026-10-02 19:50:02 UTC
+Date/Publication: 2026-12-01 22:00:02 UTC

@@ -1,7 +1,7 @@
-3a69f275ed5d9743b5d0eb72f52a775a *DESCRIPTION
+42f0956f23e26a53d26516de9f1f4796 *DESCRIPTION
 4c2ea857e67073a7a3e64afd2cbd53a6 *NAMESPACE
-845abb10793cd6bde6c6a6e45a65ac1b *NEWS.md
-9c515d1d159996efbc4ba9224a6ff3f9 *R/client.R
+264e7dedfb5d9494863799ea3df59ec0 *NEWS.md
+c9e500f3e56e6fa8b4f1f0e63ea766ff *R/client.R
 330486fa7fe51c21debd28dd6d0b2d0d *R/generics.R
 e5218978b1b6990327f812b2f2be7ff3 *R/proto.R
 813283419c3447687930f33803e14f7c *R/rgrpc-package.R
@@ -9,7 +9,7 @@ e5218978b1b6990327f812b2f2be7ff3 *R/proto.R
 75aadb8a7ebf514f0d3dcdf536b0e275 *R/shim.R
 782ac51a7de0d7f54560bdb496e3684d *R/tls.R
 47a8923508dddd284e28e7656b337e78 *README.md
-8f382b1548853020d523878e5e31aa0d *build/partial.rdb
+8d432e62ca9dab128ec76eab80f2b8be *build/partial.rdb
 d982604682aad9d89239299f1b31a507 *cleanup
 5d95cd56b56eca10b1c9951b3e50b2e0 *configure
 d1a458b25115980d80c0438922bedb5a *inst/examples/cri-list-pods.R
@@ -24,14 +24,14 @@ cbe9e71e343d00865148038d758af8de *inst/tinytest/protos/demo.proto
 98062fc110b84a41ab2176649d290d62 *inst/tinytest/test_await.R
 7c8b09f2be4c623f6dda4b330cc52a8e *inst/tinytest/test_await_server.R
 215ec5d9c19179fdd0678de2e69ad1f3 *inst/tinytest/test_cleanup.R
-b9e7d119c54ada193c2fa42a58850247 *inst/tinytest/test_client.R
+3ced89d2cfca77da513b2c0c29980a6d *inst/tinytest/test_client.R
 ef62a607448be30de73b2b5bf79bf63d *inst/tinytest/test_cri.R
 c2b7b7d1079e9705d70e626239f701bd *inst/tinytest/test_dispatch.R
 4ffe22f34d59ebf3e1b5beb7799a0614 *inst/tinytest/test_fencing.R
 2599032b70ea60b65306ee45221eb66a *inst/tinytest/test_grpc.R
 a5f472a4cb176e22e12886333b81392b *inst/tinytest/test_keepalive.R
 c9c834927e59c22afdcf80fcc78aa326 *inst/tinytest/test_poll.R
-ef6b36a1959c6d9ea3b2663b754bf79c *inst/tinytest/test_proto.R
+634eaf65a1f3b3f0dfb2d83d68bfe31f *inst/tinytest/test_proto.R
 a499ab7af3d71435fdeb5371d64641b0 *inst/tinytest/test_server.R
 833da9355ea0d1c82f8e3fb0d3211e0e *inst/tinytest/test_services.R
 e5ff1d9d9f5094688ec51feb51813665 *inst/tinytest/test_stream.R
